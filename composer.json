@@ -1,0 +1,19 @@
+{
+    "name": "rachi/work8",
+    "autoload": {
+        "psr-4": {
+            "Rachi\\Work8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "codegenius13-ops",
+            "email": "cashthapa6174@gmail.com"
+        }
+    ],
+    "require": {
+        "illuminate/view": "^9.52",
+        "illuminate/filesystem": "^9.52",
+        "illuminate/events": "^9.52"
+    }
+}
